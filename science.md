@@ -56,7 +56,7 @@ a dynamical origin. As part of my summer project, I explore the possibility for 
 dynamical origin by conducting a series of <i>N</i>-body simulations of a Milky Way-like
 galaxy being perturb by a Sagittarius-like dwarf galaxy impact using the RAMSES code
 (Teyssier, 2002).
-<video width="100%" height="220px" controls>
+<video width="100%" controls>
     <source src="/assets/movies/milkyway.mp4" type="video/mp4">
 </video>
 <!--

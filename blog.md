@@ -1,6 +1,6 @@
 ---
 layout: onecolumn
-tile: Jonathan Petersson
+title: Jonathan Petersson
 date: 2026-04-13
 ---
 

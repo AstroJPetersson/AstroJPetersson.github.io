@@ -5,7 +5,7 @@ date: 2025-05-08
 ---
 
 # THIS WEBSITE
-<hr style="width:40%; margin-left: 0%;">
+<hr style="width:100%; margin-left: 0%;">
 
 <img class="right" style="margin-left: 5%; margin-right: 5%; margin-bottom: 5%;"
 src="/assets/images/jekyll.png" alt="jekyll" width="20%" height="100%">
