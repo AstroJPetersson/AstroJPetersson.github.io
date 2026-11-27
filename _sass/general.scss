@@ -1,40 +1,26 @@
 /* ========================== *
  * Styling options for header *
  * ========================== */
-.verticalmenu{
-    font-family: AnonymousPro;
-    font-weight: bold;
-    font-size: 18pt;
-}
-.horizontalmenu{
-    font-family: AnonymousPro;
-    font-weight: bold;
-    font-size: 22pt;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
-}
 .title{
-    font-family: AnonymousPro;
+    font-family: Verdana;
     font-weight: bold;
-    font-size: 40pt;
+    font-size: 30pt;
     margin: 0pt;
 }
 .desc{
     font-weight: normal;
     font-style: italic;
-    font-size: 18pt;
+    font-size: 16pt;
 }
 .iconsize{
-    font-size: 22pt;
+    font-size: 20pt;
 }
 
 /* ================================ *
  * Styling options for bottom panel *
  * ================================ */
 .updated{
-    font-family: AnonymousPro;
+    font-family: Verdana;
     font-size: 10pt;
     display: flex;
     flex-wrap: wrap;
@@ -81,8 +67,8 @@ table, td, th {
     padding: 4px;
 }
 html, body {
-    font-family: AnonymousPro;
-    font-size: 14pt;
+    font-family: Verdana;
+    font-size: 12pt;
     height: 100%;
     min-height: 100%;
 }

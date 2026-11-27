@@ -17,7 +17,7 @@
     height: 100%;
 }
 .onecolumnheader{
-    font-family: AnonymousPro;
+    font-family: Verdana;
     font-weight: bold;
     text-align: center;
     padding-top: 10%;
@@ -29,8 +29,21 @@
     justify-content: space-between;
 }
 .onecolumncontent{
-    font-family: AnonymousPro;
+    font-family: Verdana;
     font-weight: normal;
     text-align: left;
     padding-bottom: 2%;
+}
+
+/* ========================== *
+ * Styling options for header *
+ * ========================== */
+ .horizontalmenu{
+    font-family: Verdana;
+    font-weight: bold;
+    font-size: 18pt;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
 }
