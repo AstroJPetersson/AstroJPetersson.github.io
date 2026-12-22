@@ -61,7 +61,7 @@ McMillan P. J., <b>Petersson J.</b>, Tepper-Garcia T., Bland-Hawthorn J., Antoja
 </ol>
 <br>
 
-## Talks
+## Conference Talks
 <i>European Astronomical Society Annual Meeting 2026</i><br>
 Lausanne, Switzerland - June/July, 2026<br>
 <b>Flash Talk (2x)</b>

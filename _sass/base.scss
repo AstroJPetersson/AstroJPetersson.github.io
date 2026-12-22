@@ -111,6 +111,82 @@ html, body{
     padding-bottom: 2%;
 }
 
+/* ============================================= *
+ * Highlighted research block (research.md)      *
+ * title and publications across the full width, *
+ * then abstract on the left and image on the    *
+ * right; image goes below the abstract on mobile *
+ * ============================================= */
+.highlight{
+    border: 1px solid black;
+    background-color: rgba(255, 255, 255, 0.4);
+    margin: 1.5em 0;
+    padding: 1em;
+}
+.highlight-body{                        /* row holding the abstract and the image */
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.2em;                         /* space between abstract and image */
+}
+.highlight-title{
+    margin-top: 0;
+    margin-bottom: 0.4em;
+}
+.highlight-pubs{                        /* publication line below the title */
+    font-size: 0.8em;
+    margin-top: 0;
+    margin-bottom: 0.8em;
+}
+.highlight-abstract{
+    flex: 1;                            /* abstract takes the remaining width */
+    min-width: 0;
+    margin: 0;
+}
+.highlight-abstract p{                  /* several paragraphs: <div class="highlight-abstract"><p>…</p></div> */
+    margin: 0 0 0.8em;
+}
+.highlight-abstract p:last-child{
+    margin-bottom: 0;
+}
+.highlight-image{                      /* width per figure: <figure class="highlight-image" style="--width: 30%;"> */
+    flex: 0 0 var(--width, 45%);        /* image column width; 45% if --width is not set */
+    margin: 0;
+}
+.highlight-image img{
+    border: 1px solid black;
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.highlight-image video{                 /* a video can be used in place of the image */
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.highlight-wide{                        /* optional: image full-width below the abstract */
+    flex-direction: column;
+}
+.highlight-wide .highlight-image{
+    flex: none;
+    width: var(--width, 100%);          /* full width if --width is not set */
+    margin: 0 auto;                     /* centred when narrower than the block */
+}
+.highlight-image figcaption{
+    font-size: 0.75em;
+    margin-top: 0.4em;
+}
+
+@media (max-width: $breakpoint){        /* set in _config.yml (style.breakpoint) */
+    .highlight-body{
+        flex-direction: column;         /* image goes below the abstract */
+    }
+    .highlight-image{
+        flex: none;
+        width: 100%;
+    }
+}
+
 /* =============== *
  * General buttons *
  * =============== */
