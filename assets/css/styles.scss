@@ -1,7 +1,23 @@
 ---
 ---
-@import "general";
-@import "sidebars";
-@import "onecolumn";
-@import "place";
-@import "click";
+// Header settings from _config.yml (header:), used in _sass/general.scss
+$header-name-size: {{ site.header.name_size | default: "30pt" }};
+$header-name-color: {{ site.header.name_color | default: "inherit" }};
+$header-title-size: {{ site.header.title_size | default: "16pt" }};
+$header-profile-size: {{ site.header.profile_size | default: "60%" }};
+
+// Page text colour from _config.yml (style.text_color)
+$text-color: {{ site.style.text_color | default: "black" }};
+// Font of all text from _config.yml (style.font_family)
+$font-family: {{ site.style.font_family | default: "Verdana" }};
+// Base font size from _config.yml (style.font_size)
+$font-size: {{ site.style.font_size | default: "12pt" }};
+
+// Faded text colour from _config.yml (style.muted_color): website information, "Last updated"
+$muted-color: {{ site.style.muted_color | default: "rgba(0, 0, 0, 0.4)" }};
+
+// Mobile breakpoint from _config.yml (style.breakpoint): at or below this width the header goes above the content
+$breakpoint: {{ site.style.breakpoint | default: "700px" }};
+
+@import "base";
+@import "layout";

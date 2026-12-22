@@ -1,19 +1,18 @@
 ---
-layout: onecolumn
-title: Jonathan Petersson
+title: Website
 date: 2025-05-08
 ---
 
-# THIS WEBSITE
-<hr style="width:100%; margin-left: 0%;">
+# This Website
+<hr>
 
-<img class="right" style="margin-left: 5%; margin-right: 5%; margin-bottom: 5%;"
-src="/assets/images/jekyll.png" alt="jekyll" width="20%" height="100%">
+<img class="right" style="margin-left: 2%; margin-right: 2%; margin-bottom: 2%;"
+src="/assets/images/jekyll.png" alt="jekyll" width="15%" height="100%">
 
-<div style="text-align: justify;">
+<p style="text-align: justify;">
 This website was constructed using <a class="link" href="https://jekyllrb.com/">Jekyll</a>, 
 a static site generator. By simply writting text in any free-of-choice markup language, Jekyll 
 can create a static website, using a pre-defined layout. The layout of this website was created
 from scratch. If you are intereted in using this layout for your own Jekyll website, please reach
 out via e-mail.
-</div>
+</p>

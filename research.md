@@ -1,12 +1,10 @@
 ---
-layout: onecolumn
-title: Jonathan Petersson
-topic: science
+title: Research Work
 date: 2026-10-08
 ---
 
-<h1 id="research-projects">RESEARCH WORK</h1>
-<hr style="width:100%; margin-left: 0%;">
+<h1 id="research-projects">Research Work</h1>
+<hr>
 
 <h2 id="noctua-simulations">NOCTUA Suite of Simulations</h2>
 <div>

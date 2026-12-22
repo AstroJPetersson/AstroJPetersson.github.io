@@ -1,0 +1,48 @@
+/* ============================= *
+ * Styling for two column layout *
+ * ============================= */
+.backstyle{
+    background-color: rgb(192, 192, 192);
+    margin: 0;
+    padding: 0;
+}
+.columns{
+    margin: auto;
+    display: flex;                      /* header and content side by side */
+    flex-direction: row;
+    align-items: flex-start;            /* each column only as tall as its own content */
+    gap: 5%;                            /* space between the columns */
+    width: 90%;                         /* width of both columns combined */
+    max-width: 800px;                   /* max width of both columns */
+}
+.header{
+    font-weight: bold;
+    text-align: right;
+    padding-top: 10%;
+    width: 25%;
+}
+.content{
+    font-weight: normal;
+    text-align: left;
+    padding-top: 10%;
+    padding-bottom: 2%;
+    flex: 1;                            /* content fills the remaining width */
+    min-width: 0;                       /* wide images/tables shrink instead of overflowing */
+}
+
+@media (max-width: $breakpoint){        /* set in _config.yml (style.breakpoint) */
+    .columns{
+        flex-direction: column;
+        gap: 2em;                       /* space between header and content when stacked */
+    }
+    .header, .content{
+        flex: none;
+        width: 100%;
+    }
+    .header{
+        text-align: center;
+    }
+    .content{
+        padding-top: 0;
+    }
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Title -->
+    <title>{{ page.title }}</title>
+    <link rel="icon" href="assets/images/icon2.png" type="image/png">
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    <!-- Phosphor icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="backstyle">
+    <div class="columns">
+        <!-- Header -->
+        <div class="header">
+            <!-- Profile picture -->
+            {% if page.topic == 'about' %}
+            <img class="profile" src="/assets/images/profile4_git.jpg" alt="profile_picture">
+            {% endif %}
+            <!-- Name and title -->
+            <p class="name">{{ site.author.name }}</p>
+            <p class="title">{{ site.author.title }}</p>
+            <!-- Navigation -->
+            {% include navigation.html %}
+            <!-- Contact details -->
+            <p class="contact">
+                <a href="mailto:astrojpetersson@tutamail.com" class="contact-detail">
+                    <i class="ph ph-envelope contact-icon"></i>
+                    <span class="contact-text">astrojpetersson@tutamail.com</span>
+                </a>
+                <a href="https://linkedin.com/in/astrojpetersson" class="contact-detail">
+                    <i class="ph ph-linkedin-logo contact-icon"></i>
+                    <span class="contact-text">linkedin.com/in/astrojpetersson</span>
+                </a>
+                <a href="https://github.com/AstroJPetersson" class="contact-detail">
+                    <i class="ph ph-github-logo contact-icon"></i>
+                    <span class="contact-text">github.com/AstroJPetersson</span>
+                </a>
+                <a href="https://codeberg.org/AstroJPetersson" class="contact-detail">
+                    <img src="/assets/images/codeberg_blue.svg" class="contact-image" alt="codeberg">
+                    <span class="contact-text">codeberg.org/AstroJPetersson</span>
+                </a>
+                <a href="https://orcid.org/0000-0001-7248-3898" class="contact-detail">
+                    <img src="/assets/images/ORCID.png" class="contact-image" alt="orcid">
+                    <span class="contact-text">orcid.org/0000-0001-7248-3898</span>
+                </a>
+                <a href="https://scixplorer.org/search?p=1&q=author%3A%22Petersson%2C+Jonathan%22+year%3A2022-&sort=score+desc&sort=date+desc&d=astrophysics" class="contact-detail">
+                    <img src="/assets/images/SciX.svg" class="contact-image" alt="scix">
+                    <span class="contact-text">SciX Publication List</span>
+                </a>
+                <a href="https://people.epfl.ch/jonathan.petersson?lang=en" class="contact-detail">
+                    <img src="/assets/images/epfl.svg" class="contact-image" style="width: 2em;" alt="EPFL">
+                    <span class="contact-text">Contact Information</span>
+                </a>
+            </p>
+            <!-- Website information -->
+            <div class="info">
+                <span><i class="ph ph-copyright info-icon"></i> 2026 {{ site.author.short_name }}. All Rights Reserved.</span>
+                <a href="/website.html" class="info-more">
+                    <i class="ph ph-info info-icon"></i> More information about this website.
+                </a>
+                <!-- Simple Analytics credit -->
+                {% include simpleanalytics.html %}
+            </div>
+        </div>
+        <!-- Content -->
+        <div class="content">
+            {{ content }}
+            <!-- Website information -->
+            <p class="updated">
+                Last updated: {{ page.date }}
+            </p>
+        </div>
+    </div>
+    <!-- 100% privacy-first analytics -->
+    <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+</body>
+</html>

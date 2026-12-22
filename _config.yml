@@ -1,2 +1,45 @@
 domain: astrojpetersson.github.io       # if you want to force HTTPS, specify the domain without the http at the start, e.g. example.com
 url: https://astrojpetersson.github.io  # the base hostname and protocol for your site, e.g. http://example.com
+
+# Name and title shown in the page header and copyright line.
+# Write them in normal case; the layout converts them to uppercase.
+author:
+  name: JONATHAN PETERSSON                  # header title
+  short_name: J. Petersson                  # copyright line
+  title: PhD. Computational Astrophysics    # header subtitle
+
+# Font size and colour of the name and title in the header.
+# Sizes: any CSS size (e.g. 30pt, 2rem). Colours: any CSS colour (e.g. white,
+# hsl(222, 46%, 80%)); "inherit" uses the page text colour (style.text_color).
+# Hex colours must be quoted, e.g. "#ffffff" (otherwise YAML treats # as a comment).
+header:
+  name_size: 14pt
+  name_color: "#082567"
+  title_size: 10pt
+  # Profile picture width: a percentage of the header width (e.g. 60%) or a fixed
+  # size (e.g. 150px). Applied via .profile in _sass/base.scss; default 60%.
+  profile_size: 60%
+
+# Text colour of the page (any CSS colour; quote hex values, e.g. "#1a1a1a"). Default: black.
+style:
+  text_color: black
+  # Faded text: website information below the contact details and "Last updated"
+  # (any CSS colour). Default: rgba(0, 0, 0, 0.4), i.e. black at 40% opacity.
+  muted_color: rgba(0, 0, 0, 0.4)
+  # Font of all text (any CSS font-family value). Fonts bundled with the site:
+  # TexGyreAdventor, AnonymousPro. Names with spaces need inner quotes and
+  # a fallback is recommended, e.g. '"Times New Roman", serif'. Default: Verdana.
+  font_family: Verdana
+  # Base font size of the page text (any CSS size, e.g. 12pt, 16px). Default: 12pt.
+  font_size: 12pt
+  # Screen width at or below which the header is placed above the content
+  # (mobile layout). Any CSS width, e.g. 700px. Default: 700px.
+  breakpoint: 700px
+
+# Every page uses the site's layout (_layouts/default.html), so pages
+# don't need `layout:` in their front matter.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

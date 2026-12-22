@@ -1,0 +1,227 @@
+/* ====================== *
+ * Global styling options *
+ * ====================== */
+hr{
+    border: 1px solid black;
+}
+table, td, th{
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: left;
+    padding: 4px;
+}
+html, body{
+    font-family: $font-family;          /* set in _config.yml (style.font_family) */
+    font-size: $font-size;              /* set in _config.yml (style.font_size) */
+    color: $text-color;                 /* set in _config.yml (style.text_color) */
+}
+
+/* ========================== *
+ * Styling options for header *
+ * ========================== */
+.profile{
+    border: 1px solid black;
+    border-radius: 50%;
+    margin-bottom: 0.8em;
+    width: $header-profile-size;        /* set in _config.yml (header.profile_size) */
+    height: auto;                       /* keep the aspect ratio; a % height stretches it when the columns stack */
+}
+.name{
+    font-size: $header-name-size;       /* set in _config.yml (header.name_size) */
+    color: $header-name-color;          /* set in _config.yml (header.name_color) */
+    margin: 0;
+}
+.title{
+    font-size: $header-title-size;      /* set in _config.yml (header.title_size) */
+    font-weight: normal;
+    font-style: italic;
+    margin-top: 0.4em;
+    margin-bottom: 0;
+}
+.menu{
+    padding-top: 0.8em;
+    padding-bottom: 0.8em;
+}
+.contact{                               /* contact links, one per line */
+    margin: 0;
+    display: flex;
+    flex-direction: column;             /* stack the links vertically */
+    align-items: flex-end;              /* right-align them (flex-start = left) */
+    gap: 0.2em;
+}
+.contact-detail{
+    color: inherit;
+    text-decoration: none;
+    display: flex;
+    align-items: center;                /* icon and text vertically centred on each line */
+    gap: 0.3em;                         /* space between icon and text */
+}
+.contact-text{
+    font-size: 0.6em;
+    font-weight: normal;
+}
+.contact-icon{                          /* Phosphor icons (E-mail, LinkedIn, GitHub) */
+    font-size: 0.85em;
+}
+.contact-image{                         /* image icons (Codeberg, ORCID, SciX) */
+    display: block;
+    height: 0.85em;
+}
+.info{                                  /* website information block below the contact details */
+    font-size: 0.5em;
+    color: $muted-color;
+    display: flex;
+    flex-direction: column;             /* one element per line */
+    gap: 0.4em;                         /* vertical space between the elements */
+    padding-top: 3em;
+    padding-bottom: 5em;
+}
+.info-more{                             /* ensure that link to more website info keeps color / show no underline */
+    color: inherit;
+    text-decoration: none;
+}
+.info-icon{                             /* size of information icons */
+    font-size: 0.85em;
+}
+
+@media (max-width: $breakpoint){        /* set in _config.yml (style.breakpoint) */
+    .profile{
+        max-width: 20%;
+    }
+    .contact{
+        align-items: center;            /* centre the contact links when the columns stack */
+    }
+    .info{
+        padding-bottom: 0;
+    }
+}
+
+/* ================================ *
+ * Styling options for main content *
+ * ================================ */
+.right{
+    float: right;
+}
+
+.updated{
+    font-size: 0.8em;
+    color: $muted-color;
+    text-align: right;
+    padding-top: 5%;
+    padding-bottom: 2%;
+}
+
+/* =============== *
+ * General buttons *
+ * =============== */
+.activebutton{
+    color: inherit;
+    text-decoration: underline;
+    transition-duration: 0.4s;
+}
+.inactivebutton{
+    color: inherit;
+    text-decoration: none;
+    transition-duration: 0.4s;
+}
+.inactivebutton:hover{
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* ================== *
+ * Navigation buttons *
+ * ================== */
+.activebutton-nav{
+    color: inherit;
+    text-decoration: underline;
+    transition-duration: 0.4s;
+}
+.inactivebutton-nav{
+    color: inherit;
+    text-decoration: none;
+    transition-duration: 0.4s;
+}
+.inactivebutton-nav:hover{
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* ============ *
+ * General link *
+ * ============ */
+.link{
+    color: inherit;
+    text-decoration: underline;
+}
+
+/* ======== *
+ * DOI link *
+ * ======== */
+.doi{
+    color: purple;
+    text-decoration: underline;
+}
+
+/* ========== *
+ * Blog posts *
+ * ========== */
+.blogpost{
+    font-size: 14pt;
+    color: inherit;
+    text-decoration: none;
+}
+.blogpost:hover{
+    text-decoration: underline;
+}
+
+
+/* =============== *
+ * Available fonts *
+ * =============== */
+@font-face{
+    font-family: TexGyreAdventor;
+    src: url(fonts/texgyreadventor-regular.otf);
+    font-style: normal;
+}
+@font-face{
+    font-family: TexGyreAdventor;
+    src: url(fonts/texgyreadventor-bold.otf);
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face{
+    font-family: TexGyreAdventor;
+    src: url(fonts/texgyreadventor-italic.otf);
+    font-weight: normal;
+    font-style: italic;
+}
+@font-face{
+    font-family: TexGyreAdventor;
+    src: url(fonts/texgyreadventor-bolditalic.otf);
+    font-weight: bold;
+    font-style: italic;
+}
+@font-face{
+    font-family: AnonymousPro;
+    src: url(fonts/AnonymousPro-Regular.ttf);
+    font-style: normal;
+}
+@font-face{
+    font-family: AnonymousPro;
+    src: url(fonts/AnonymousPro-Bold.ttf);
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face{
+    font-family: AnonymousPro;
+    src: url(fonts/AnonymousPro-Italic.ttf);
+    font-weight: normal;
+    font-style: italic;
+}
+@font-face{
+    font-family: AnonymousPro;
+    src: url(fonts/AnonymousPro-BoldItalic.ttf);
+    font-weight: bold;
+    font-style: italic;
+}
